@@ -1,7 +1,7 @@
 # §14a EnWG Modul 3 – Zeitvariable Netzentgelte
 # Netzbetreiber: Westnetz GmbH
-# Quelle: https://www.westnetz.de/content/dam/revu-global/westnetz/documents/ueber-westnetz/unser-netz/netzentgelte-strom/preisblaetter-westnetz-strom-01-01-2026.pdf
-# Letzte Aktualisierung: 2026-01-01
+# Quelle: https://www.westnetz.de/content/dam/revu-global/westnetz/documents/ueber-westnetz/unser-netz/netzentgelte-strom/preisblaetter-westnetz-strom-01-01-2027.pdf
+# Letzte Aktualisierung: 2026-12-21
 
 id: westnetz
 name: "Westnetz GmbH"
@@ -96,7 +96,7 @@ tariffs:
       - from: "07:00"
         to: "15:00"
         tariff: ST
-        price_ct_kwh_net: 8.93
+        price_ct_kwh_net: 8.39
       - from: "15:00"
         to: "20:00"
         tariff: HT
@@ -104,7 +104,7 @@ tariffs:
       - from: "20:00"
         to: "24:00"
         tariff: ST
-        price_ct_kwh_net: 8.93
+        price_ct_kwh_net: 8.39
     Q2:
       - from: "00:00"
         to: "07:00"
@@ -113,7 +113,7 @@ tariffs:
       - from: "07:00"
         to: "15:00"
         tariff: ST
-        price_ct_kwh_net: 8.93
+        price_ct_kwh_net: 8.39
       - from: "15:00"
         to: "20:00"
         tariff: HT
@@ -121,7 +121,7 @@ tariffs:
       - from: "20:00"
         to: "24:00"
         tariff: ST
-        price_ct_kwh_net: 8.93
+        price_ct_kwh_net: 8.39
     Q3:
       - from: "00:00"
         to: "07:00"
@@ -130,7 +130,7 @@ tariffs:
       - from: "07:00"
         to: "15:00"
         tariff: ST
-        price_ct_kwh_net: 8.93
+        price_ct_kwh_net: 8.39
       - from: "15:00"
         to: "20:00"
         tariff: HT
@@ -138,7 +138,7 @@ tariffs:
       - from: "20:00"
         to: "24:00"
         tariff: ST
-        price_ct_kwh_net: 8.93
+        price_ct_kwh_net: 8.39
     Q4:
       - from: "00:00"
         to: "07:00"
@@ -147,7 +147,7 @@ tariffs:
       - from: "07:00"
         to: "15:00"
         tariff: ST
-        price_ct_kwh_net: 8.93
+        price_ct_kwh_net: 8.39
       - from: "15:00"
         to: "20:00"
         tariff: HT
@@ -155,4 +155,4 @@ tariffs:
       - from: "20:00"
         to: "24:00"
         tariff: ST
-        price_ct_kwh_net: 8.93
+        price_ct_kwh_net: 8.39
