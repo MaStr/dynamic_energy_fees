@@ -1,14 +1,12 @@
 # TODO: Tarife 2027
 
-Stand: 21.12.2026. 45 Betreiber, davon 44 mit Werten für 2027 und 1 ohne.
+Stand: 21.12.2026. 45 Betreiber, alle mit Werten für 2027.
 
 Vorgehen: siehe Skill `find-tariffs` (`.claude/skills/find-tariffs/`, lokal, nicht im Repo).
 
 ## Find-2027
 
-Die Websites sperren automatische Abrufe (Cloudflare). Preisblatt im eigenen Browser öffnen, speichern und eintragen. Danach das Issue schließen.
-
-- [ ] **Find-2027:** **Avacon Netz GmbH (AVANG)** ([`avacon`](operators/de/avacon.yaml)) – [Website](https://www.avacon-netz.de), Issue #19
+Nichts mehr offen.
 
 ## Verify: vorläufige Werte
 
@@ -53,6 +51,7 @@ Am 21.12.2026 aus dem Preisblatt übernommen (endgültig oder nicht als vorläuf
 - [ ] **Verify:** **TEN Thüringer Energienetze GmbH & Co. KG** ([`thueringer-energienetze`](operators/de/thueringer-energienetze.yaml)) – [Preisblatt 2027](https://www.thueringer-energienetze.com/Content/Documents/Energiepartner/TEN_NNE_Strom_2027.pdf)
 - [ ] **Verify:** **SYNA GmbH (Süwag Netz AG)** ([`syna`](operators/de/syna.yaml)) – [Website](https://www.syna.de/netzentgelte), `preisblaetter-strom-2027-syna-gmbh.pdf`, Preisblatt 6a
 - [ ] **Verify:** **E.DIS Netz GmbH** ([`edis`](operators/de/edis.yaml)) – [Preisblatt 2027](https://www.e-dis-netz.de/content/dam/revu-global/e-dis-netz/dokumente/Preisblaetter_Netzentgelte_Strom_20270101.pdf) – Website gesperrt (Cloudflare), im Browser öffnen
+- [ ] **Verify:** **Avacon Netz GmbH (AVANG)** ([`avacon`](operators/de/avacon.yaml)) – [Website](https://www.avacon-netz.de), `Preisblätter_AVANG_Strom_01.01.2027.pdf`
 
 ## Verify: erledigt
 
