@@ -1,6 +1,6 @@
 # TODO: Tarife 2027
 
-Stand: 21.12.2026. 45 Betreiber, davon 41 mit Werten für 2027 und 4 ohne.
+Stand: 21.12.2026. 45 Betreiber, davon 42 mit Werten für 2027 und 3 ohne.
 
 Vorgehen: siehe Skill `find-tariffs` (`.claude/skills/find-tariffs/`, lokal, nicht im Repo).
 
@@ -11,7 +11,6 @@ Die Websites sperren automatische Abrufe (Cloudflare). Preisblatt im eigenen Bro
 - [ ] **Find-2027:** **Avacon Netz GmbH (AVANG)** ([`avacon`](operators/de/avacon.yaml)) – [Website](https://www.avacon-netz.de), Issue #19
 - [ ] **Find-2027:** **Bayernwerk Netz GmbH** ([`bayernwerk`](operators/de/bayernwerk.yaml)) – [vorläufiges Preisblatt](https://www.bayernwerk-netz.de/content/dam/revu-global/bayernwerk-netz/files/netz/netzzugang/netzentgeltestrom/bayernwerk-preisblatt-netzentgelte-2027-vorlauefig.pdf) (Link aus der Websuche), prüfen ob es schon ein endgültiges gibt, Issue #20
 - [ ] **Find-2027:** **E.DIS Netz GmbH** ([`edis`](operators/de/edis.yaml)) – [Preisblatt ab 01.01.2027](https://www.e-dis-netz.de/content/dam/revu-global/e-dis-netz/dokumente/Preisblaetter_Netzentgelte_Strom_20270101.pdf) (Link aus der Websuche, laut Suche endgültig), Issue #21
-- [ ] **Find-2027:** **SYNA GmbH (Süwag Netz AG)** ([`syna`](operators/de/syna.yaml)) – [Website](https://www.syna.de/netzentgelte), Issue #26
 
 ## Verify: vorläufige Werte
 
@@ -54,6 +53,7 @@ Am 21.12.2026 aus dem Preisblatt übernommen (endgültig oder nicht als vorläuf
 - [ ] **Verify:** **Stadtwerke Saarbrücken Netz AG** ([`stadtwerke-saarbruecken`](operators/de/stadtwerke-saarbruecken.yaml)) – [Preisblatt 2027](https://www.saarbruecker-stadtwerke.de/media/download-6b227a892ed05) – HT 8,40 im Blatt gerundet, elektronischer Wert 0,08396200 €/kWh
 - [ ] **Verify:** **Stadtwerke Schwäbisch Hall GmbH** ([`stadtwerke-schwaebisch-hall`](operators/de/stadtwerke-schwaebisch-hall.yaml)) – [Preisblatt 2027](https://stadtwerke-hall.de/fileadmin/files/Downloads/Netzdaten_Strom/4_Netzentgelte/4Preisblatt_NNE_Strom_2027.pdf) – HT/NT nur noch Q1+Q4, 2026 auch Q2
 - [ ] **Verify:** **TEN Thüringer Energienetze GmbH & Co. KG** ([`thueringer-energienetze`](operators/de/thueringer-energienetze.yaml)) – [Preisblatt 2027](https://www.thueringer-energienetze.com/Content/Documents/Energiepartner/TEN_NNE_Strom_2027.pdf)
+- [ ] **Verify:** **SYNA GmbH (Süwag Netz AG)** ([`syna`](operators/de/syna.yaml)) – [Website](https://www.syna.de/netzentgelte), `preisblaetter-strom-2027-syna-gmbh.pdf`, Preisblatt 6a
 
 ## Verify: erledigt
 
