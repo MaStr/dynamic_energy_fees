@@ -2,6 +2,8 @@
 # Netzbetreiber: Netz Leipzig GmbH
 # Quelle: https://files.l.de/lde-typo3/Netz/Downloads/Netznutzung/Strom/Netz_Leipzig_Preisblatt_NNE_Strom_2026_final.pdf
 # Stand Preisblatt: final, gültig ab 01.01.2026
+# Quelle 2027: https://files.l.de/lde-typo3/Netz/Downloads/Netznutzung/Strom/Netz_Leipzig_Preisblatt_voraussichtlicheNNE_Strom_2027.pdf
+# Stand 2027: vorläufig, voraussichtlich, gültig ab 01.01.2027
 
 id: netz-leipzig
 name: "Netz Leipzig GmbH"
@@ -64,3 +66,57 @@ tariffs:
         to: "24:00"
         tariff: ST
         price_ct_kwh_net: 4.29
+  "2027":
+    # VORLÄUFIG (Veröffentlichung nach § 20 Abs. 1 EnWG) – endgültige Werte folgen zum Jahresende
+    Q1:
+      - from: "00:00"
+        to: "02:45"
+        tariff: ST
+        price_ct_kwh_net: 4.57
+      - from: "02:45"
+        to: "03:45"
+        tariff: NT
+        price_ct_kwh_net: 1.64
+      - from: "03:45"
+        to: "17:30"
+        tariff: ST
+        price_ct_kwh_net: 4.57
+      - from: "17:30"
+        to: "19:30"
+        tariff: HT
+        price_ct_kwh_net: 5.16
+      - from: "19:30"
+        to: "24:00"
+        tariff: ST
+        price_ct_kwh_net: 4.57
+    Q2:
+      - from: "00:00"
+        to: "24:00"
+        tariff: ST
+        price_ct_kwh_net: 4.57
+    Q3:
+      - from: "00:00"
+        to: "24:00"
+        tariff: ST
+        price_ct_kwh_net: 4.57
+    Q4:
+      - from: "00:00"
+        to: "02:45"
+        tariff: ST
+        price_ct_kwh_net: 4.57
+      - from: "02:45"
+        to: "03:45"
+        tariff: NT
+        price_ct_kwh_net: 1.64
+      - from: "03:45"
+        to: "17:30"
+        tariff: ST
+        price_ct_kwh_net: 4.57
+      - from: "17:30"
+        to: "19:30"
+        tariff: HT
+        price_ct_kwh_net: 5.16
+      - from: "19:30"
+        to: "24:00"
+        tariff: ST
+        price_ct_kwh_net: 4.57

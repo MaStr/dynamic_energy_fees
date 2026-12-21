@@ -5,8 +5,8 @@
 # Stand 2025: 18.12.2024, Modul 3 ab 01.04.2025
 # Quelle 2026: https://www.eam-netz.de/fileadmin/user_upload/Ueber_Uns/Netzinformation/Netzentgelte/strom/251215_Preisblatt_EAM_Netz_Strom_2026_-_final.pdf
 # Stand 2026: final, gültig 01.01.2026–31.12.2026
-# Quelle 2027: https://www.eam-netz.de/fileadmin/user_upload/Ueber_Uns/Netzinformation/Netzentgelte/strom/261008_Preisblatt_EAM_Netz_Strom_2027_-_unter_Vorbehalt.pdf
-# Stand 2027: vorläufig (unter Vorbehalt), 08.10.2026
+# Quelle 2027: https://www.eam-netz.de/fileadmin/user_upload/Ueber_Uns/Netzinformation/Netzentgelte/strom/261211_Preisblatt_EAM_Netz_Strom_2027.pdf
+# Stand 2027: endgültig, 11.12.2026
 
 id: eam-netz
 name: "EAM Netz GmbH"
@@ -232,7 +232,7 @@ tariffs:
         tariff: NT
         price_ct_kwh_net: 1.64
   "2027":
-    # VORLÄUFIG (Veröffentlichung nach § 20 Abs. 1 EnWG) – endgültige Werte folgen zum Jahresende
+    # Stand 2027: endgültig, 11.12.2026
     Q1:
       - from: "00:00"
         to: "06:00"

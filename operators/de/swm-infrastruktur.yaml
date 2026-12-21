@@ -3,7 +3,7 @@
 # Quelle 2026: https://www.swm-infrastruktur.de/dam/swm-infrastruktur/dokumente/strom/netzzugang-netznutzungsentgelte/preisblaetter-2026/strom-preisblatt-2026.pdf
 # Stand 2026: 12/2025, gültig ab 01.01.2026
 # Quelle 2027: https://www.swm-infrastruktur.de/dam/swm-infrastruktur/dokumente/strom/netzzugang-netznutzungsentgelte/preisblaetter-2027/strom-preisblatt-2027.pdf
-# Stand 2027: vorläufig, 10/2026
+# Stand 2027: endgültig, 12/2026
 
 id: swm-infrastruktur
 name: "SWM Infrastruktur GmbH & Co. KG"
@@ -67,7 +67,7 @@ tariffs:
         tariff: ST
         price_ct_kwh_net: 6.47
   "2027":
-    # VORLÄUFIG (Veröffentlichung nach § 20 Abs. 1 EnWG) – endgültige Werte folgen zum Jahresende; 2027 ganzjährig
+    # Stand 2027: endgültig, 12/2026; 2027 ganzjährig
     Q1:
       - from: "00:00"
         to: "06:30"

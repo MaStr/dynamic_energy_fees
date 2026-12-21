@@ -2,6 +2,8 @@
 # Netzbetreiber: Netze Duisburg GmbH
 # Quelle: https://www.netze-duisburg.de/fileadmin/user_upload/Netz_nutzen/Netzentgelte/Strom/251215_Netze_Duisburg_-_Preisblatt_Strom_2026_Final.pdf
 # Stand Preisblatt: 15.12.2025 (final), gültig ab 01.01.2026
+# Quelle 2027: https://www.netze-duisburg.de/fileadmin/user_upload/Netz_nutzen/Netzentgelte/Strom/261215_Netze_Duisburg_-_Preisblatt_Strom_2027_Final.pdf
+# Stand 2027: endgültig, 15.12.2026
 
 id: netze-duisburg
 name: "Netze Duisburg GmbH"
@@ -56,3 +58,56 @@ tariffs:
         to: "24:00"
         tariff: ST
         price_ct_kwh_net: 6.94
+  "2027":
+    Q1:
+      - from: "00:00"
+        to: "00:15"
+        tariff: ST
+        price_ct_kwh_net: 7.38
+      - from: "00:15"
+        to: "06:15"
+        tariff: NT
+        price_ct_kwh_net: 2.95
+      - from: "06:15"
+        to: "14:45"
+        tariff: ST
+        price_ct_kwh_net: 7.38
+      - from: "14:45"
+        to: "19:15"
+        tariff: HT
+        price_ct_kwh_net: 9.99
+      - from: "19:15"
+        to: "24:00"
+        tariff: ST
+        price_ct_kwh_net: 7.38
+    Q2:
+      - from: "00:00"
+        to: "24:00"
+        tariff: ST
+        price_ct_kwh_net: 7.38
+    Q3:
+      - from: "00:00"
+        to: "24:00"
+        tariff: ST
+        price_ct_kwh_net: 7.38
+    Q4:
+      - from: "00:00"
+        to: "00:15"
+        tariff: ST
+        price_ct_kwh_net: 7.38
+      - from: "00:15"
+        to: "06:15"
+        tariff: NT
+        price_ct_kwh_net: 2.95
+      - from: "06:15"
+        to: "14:45"
+        tariff: ST
+        price_ct_kwh_net: 7.38
+      - from: "14:45"
+        to: "19:15"
+        tariff: HT
+        price_ct_kwh_net: 9.99
+      - from: "19:15"
+        to: "24:00"
+        tariff: ST
+        price_ct_kwh_net: 7.38

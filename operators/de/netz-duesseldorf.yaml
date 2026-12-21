@@ -2,8 +2,8 @@
 # Netzbetreiber: Netzgesellschaft Düsseldorf mbH
 # Quelle 2026: https://a.storyblok.com/f/274773/x/dc3a61c884/2025-12-12_finales-preisblatt-nne-strom-2026.pdf
 # Stand 2026: 18.12.2025 (final), gültig ab 01.01.2026
-# Quelle 2027: https://a.storyblok.com/f/274773/x/c02a91ce19/2026-10-09_vorlaufiges-preisblatt-nne-strom-2027.pdf
-# Stand 2027: vorläufig, 09.10.2026
+# Quelle 2027: https://a.storyblok.com/f/274773/x/ba777a189c/2026-12-07_preisblatt-nne-strom-2027.pdf
+# Stand 2027: endgültig, 07.12.2026
 
 id: netz-duesseldorf
 name: "Netzgesellschaft Düsseldorf mbH"
@@ -67,7 +67,7 @@ tariffs:
         tariff: ST
         price_ct_kwh_net: 7.91
   "2027":
-    # VORLÄUFIG (Veröffentlichung nach § 20 Abs. 1 EnWG) – endgültige Werte folgen zum Jahresende; HT/NT nur im 1. und 4. Quartal, sonst ganztägig ST
+    # Stand 2027: endgültig, 07.12.2026; HT/NT nur im 1. und 4. Quartal, sonst ganztägig ST
     Q1:
       - from: "00:00"
         to: "02:00"
