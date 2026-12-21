@@ -2,7 +2,7 @@
 
 Stand: 21.12.2026. 45 Betreiber, alle mit Werten für 2027.
 
-Vorgehen: siehe Skill `find-tariffs` (`.claude/skills/find-tariffs/`, lokal, nicht im Repo).
+Vorgehen: siehe Skill `find-tariffs` (`.claude/skills/find-tariffs/`).
 
 ## Find-2027
 
