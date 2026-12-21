@@ -1,6 +1,6 @@
 # TODO: Tarife 2027
 
-Stand: 21.12.2026. 45 Betreiber, davon 42 mit Werten für 2027 und 3 ohne.
+Stand: 21.12.2026. 45 Betreiber, davon 43 mit Werten für 2027 und 2 ohne.
 
 Vorgehen: siehe Skill `find-tariffs` (`.claude/skills/find-tariffs/`, lokal, nicht im Repo).
 
@@ -9,7 +9,6 @@ Vorgehen: siehe Skill `find-tariffs` (`.claude/skills/find-tariffs/`, lokal, nic
 Die Websites sperren automatische Abrufe (Cloudflare). Preisblatt im eigenen Browser öffnen, speichern und eintragen. Danach das Issue schließen.
 
 - [ ] **Find-2027:** **Avacon Netz GmbH (AVANG)** ([`avacon`](operators/de/avacon.yaml)) – [Website](https://www.avacon-netz.de), Issue #19
-- [ ] **Find-2027:** **Bayernwerk Netz GmbH** ([`bayernwerk`](operators/de/bayernwerk.yaml)) – [vorläufiges Preisblatt](https://www.bayernwerk-netz.de/content/dam/revu-global/bayernwerk-netz/files/netz/netzzugang/netzentgeltestrom/bayernwerk-preisblatt-netzentgelte-2027-vorlauefig.pdf) (Link aus der Websuche), prüfen ob es schon ein endgültiges gibt, Issue #20
 - [ ] **Find-2027:** **E.DIS Netz GmbH** ([`edis`](operators/de/edis.yaml)) – [Preisblatt ab 01.01.2027](https://www.e-dis-netz.de/content/dam/revu-global/e-dis-netz/dokumente/Preisblaetter_Netzentgelte_Strom_20270101.pdf) (Link aus der Websuche, laut Suche endgültig), Issue #21
 
 ## Verify: vorläufige Werte
@@ -28,6 +27,7 @@ Eingetragen ist das vorläufige Preisblatt. Sobald das endgültige erscheint: We
 - [ ] **Verify:** **SWP Stadtwerke Pforzheim GmbH & Co. KG** ([`stadtwerke-pforzheim`](operators/de/stadtwerke-pforzheim.yaml)) – [Preisblatt 2027](https://www.stadtwerke-pforzheim.de/fileadmin/user_upload/Downloads/Netze/Netznutzung_Strom/SWP_vorlaeufiges_Preisblatt_2027_Strom.pdf)
 - [ ] **Verify:** **Stadtwerke Stade GmbH** ([`stadtwerke-stade`](operators/de/stadtwerke-stade.yaml)) – [Preisblatt 2027](https://www.stadtwerke-stade.de/fileadmin/Assets/Downloads/Netzdaten/Netzdaten_Strom/Netzentgelte_Strom/Allgemeine_Dokumente/Vorl%C3%A4ufiges_Preisblatt_per_15.10.2026_Netzentgelte_SWS_Strom_ab_01.01.2027_V1.pdf)
 - [ ] **Verify:** **Versorgungsbetriebe Röttingen** ([`versorgungsbetriebe-roettingen`](operators/de/versorgungsbetriebe-roettingen.yaml)) – [Preisblatt 2027](https://www.roettingen.de/fileadmin/Dateien/Dateien/Versorgungsbetriebe/Netzentgelte/2027_vorl%C3%A4ufiges_Netzentgelt_SteuVE_nach___14a_VSB_R%C3%B6ttingen.pdf) – HT/NT jetzt in allen Quartalen, HT-Ende 21:00 statt 22:00
+- [ ] **Verify:** **Bayernwerk Netz GmbH** ([`bayernwerk`](operators/de/bayernwerk.yaml)) – [Preisblatt 2027](https://www.bayernwerk-netz.de/content/dam/revu-global/bayernwerk-netz/files/netz/netzzugang/netzentgeltestrom/bayernwerk-preisblatt-netzentgelte-2027-vorlauefig.pdf) – HT-Fenster 2027 18–21 Uhr statt 17–22 Uhr; Website gesperrt (Cloudflare), im Browser öffnen
 
 ## Verify: neu eingetragen
 
