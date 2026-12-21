@@ -5,7 +5,7 @@ description: Preisblätter der Netzbetreiber (§14a EnWG Modul 3) für ein Jahr 
 
 # Preisblätter suchen und eintragen
 
-Offene Punkte stehen in `TODO.md`, fehlende Betreiber liefert `node scripts/check-missing.mjs`.
+Fehlende Betreiber liefert `node scripts/check-missing.mjs`, vorläufige Werte `grep -l VORLÄUFIG operators/de/*.yaml`.
 
 ## 1. Suchen
 
@@ -40,4 +40,4 @@ Im YAML-Kopf `# Quelle <jahr>: <url>` und `# Stand <jahr>: endgültig|vorläufig
 
 `# VORLÄUFIG (Veröffentlichung nach § 20 Abs. 1 EnWG) – endgültige Werte folgen zum Jahresende`
 
-Danach `npm run validate`, jeden Preis und jede Uhrzeit erneut mit dem PDF vergleichen und `TODO.md` aktualisieren. Ein `missing-tariff`-Issue erst schließen, wenn die Daten auf `main` sind.
+Danach `npm run validate`, jeden Preis und jede Uhrzeit erneut mit dem PDF vergleichen. Ein `missing-tariff`-Issue erst schließen, wenn die Daten auf `main` sind.
