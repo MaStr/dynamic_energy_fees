@@ -2,6 +2,8 @@
 # Netzbetreiber: SWP Stadtwerke Pforzheim GmbH & Co. KG
 # Quelle: https://www.stadtwerke-pforzheim.de/fileadmin/user_upload/Downloads/Netze/Netznutzung_Strom/SWP_Preisblatt_2026_Strom.pdf
 # Stand Preisblatt: 15.12.2025, gültig ab 01.01.2026
+# Quelle 2027: https://www.stadtwerke-pforzheim.de/fileadmin/user_upload/Downloads/Netze/Netznutzung_Strom/SWP_vorlaeufiges_Preisblatt_2027_Strom.pdf
+# Stand 2027: vorläufig, gültig ab 01.01.2027
 
 id: stadtwerke-pforzheim
 name: "SWP Stadtwerke Pforzheim GmbH & Co. KG"
@@ -127,3 +129,121 @@ tariffs:
         to: "24:00"
         tariff: ST
         price_ct_kwh_net: 5.03
+  "2027":
+    # VORLÄUFIG (Veröffentlichung nach § 20 Abs. 1 EnWG) – endgültige Werte folgen zum Jahresende
+    Q1:
+      - from: "00:00"
+        to: "02:00"
+        tariff: ST
+        price_ct_kwh_net: 5.64
+      - from: "02:00"
+        to: "06:00"
+        tariff: NT
+        price_ct_kwh_net: 1.97
+      - from: "06:00"
+        to: "09:30"
+        tariff: ST
+        price_ct_kwh_net: 5.64
+      - from: "09:30"
+        to: "12:45"
+        tariff: HT
+        price_ct_kwh_net: 7.20
+      - from: "12:45"
+        to: "17:15"
+        tariff: ST
+        price_ct_kwh_net: 5.64
+      - from: "17:15"
+        to: "19:30"
+        tariff: HT
+        price_ct_kwh_net: 7.20
+      - from: "19:30"
+        to: "24:00"
+        tariff: ST
+        price_ct_kwh_net: 5.64
+    Q2:
+      - from: "00:00"
+        to: "02:00"
+        tariff: ST
+        price_ct_kwh_net: 5.64
+      - from: "02:00"
+        to: "06:00"
+        tariff: NT
+        price_ct_kwh_net: 1.97
+      - from: "06:00"
+        to: "09:30"
+        tariff: ST
+        price_ct_kwh_net: 5.64
+      - from: "09:30"
+        to: "12:45"
+        tariff: HT
+        price_ct_kwh_net: 7.20
+      - from: "12:45"
+        to: "17:15"
+        tariff: ST
+        price_ct_kwh_net: 5.64
+      - from: "17:15"
+        to: "19:30"
+        tariff: HT
+        price_ct_kwh_net: 7.20
+      - from: "19:30"
+        to: "24:00"
+        tariff: ST
+        price_ct_kwh_net: 5.64
+    Q3:
+      - from: "00:00"
+        to: "02:00"
+        tariff: ST
+        price_ct_kwh_net: 5.64
+      - from: "02:00"
+        to: "06:00"
+        tariff: NT
+        price_ct_kwh_net: 1.97
+      - from: "06:00"
+        to: "09:30"
+        tariff: ST
+        price_ct_kwh_net: 5.64
+      - from: "09:30"
+        to: "12:45"
+        tariff: HT
+        price_ct_kwh_net: 7.20
+      - from: "12:45"
+        to: "17:15"
+        tariff: ST
+        price_ct_kwh_net: 5.64
+      - from: "17:15"
+        to: "19:30"
+        tariff: HT
+        price_ct_kwh_net: 7.20
+      - from: "19:30"
+        to: "24:00"
+        tariff: ST
+        price_ct_kwh_net: 5.64
+    Q4:
+      - from: "00:00"
+        to: "02:00"
+        tariff: ST
+        price_ct_kwh_net: 5.64
+      - from: "02:00"
+        to: "06:00"
+        tariff: NT
+        price_ct_kwh_net: 1.97
+      - from: "06:00"
+        to: "09:30"
+        tariff: ST
+        price_ct_kwh_net: 5.64
+      - from: "09:30"
+        to: "12:45"
+        tariff: HT
+        price_ct_kwh_net: 7.20
+      - from: "12:45"
+        to: "17:15"
+        tariff: ST
+        price_ct_kwh_net: 5.64
+      - from: "17:15"
+        to: "19:30"
+        tariff: HT
+        price_ct_kwh_net: 7.20
+      - from: "19:30"
+        to: "24:00"
+        tariff: ST
+        price_ct_kwh_net: 5.64

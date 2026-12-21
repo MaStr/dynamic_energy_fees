@@ -2,8 +2,8 @@
 # Netzbetreiber: Mitteldeutsche Netzgesellschaft Strom mbH (MITNETZ STROM)
 # Quelle 2026: https://www.mitnetz-strom.de/Media/docs/default-source/datei-ablage/2026_mns_pb_endg%C3%BCltig_12-12-2025_neuescd.pdf
 # Stand 2026: endgültig, 12.12.2025
-# Quelle 2027: https://www.mitnetz-strom.de/Media/docs/default-source/datei-ablage/2027_mns_pb_vorl%C3%A4ufig.pdf
-# Stand 2027: vorläufig
+# Quelle 2027: https://www.mitnetz-strom.de/Media/docs/default-source/datei-ablage/2027_mns_pb_endg%C3%BCltig.pdf
+# Stand 2027: endgültig, gültig ab 01.01.2027
 
 id: mitnetz-strom
 name: "Mitteldeutsche Netzgesellschaft Strom mbH (MITNETZ STROM)"
@@ -78,7 +78,7 @@ tariffs:
         tariff: NT
         price_ct_kwh_net: 0.69
   "2027":
-    # VORLÄUFIG (Veröffentlichung nach § 20 Abs. 1 EnWG) – endgültige Werte folgen zum Jahresende; HT/NT nur im 1. und 4. Quartal, sonst ganztägig ST
+    # Stand 2027: endgültig, gültig ab 01.01.2027; HT/NT nur im 1. und 4. Quartal, sonst ganztägig ST
     Q1:
       - from: "00:00"
         to: "03:00"

@@ -2,6 +2,8 @@ id: bayernwerk
 name: Bayernwerk Netz GmbH
 website: https://www.bayernwerk-netz.de
 # https://www.bayernwerk-netz.de/content/dam/revu-global/bayernwerk-netz/files/netz/netzzugang/netzentgeltestrom/bayernwerk-preisblatt-netzentgelte-2026.pdf
+# Quelle 2027: https://www.bayernwerk-netz.de (bayernwerk-preisblatt-netzentgelte-2027.pdf)
+# Stand 2027: endgültig, PDF vom 08.12.2026
 regions:
 - Bayern
 tariffs:
@@ -58,3 +60,57 @@ tariffs:
        to: '24:00'
        tariff: ST
        price_ct_kwh_net: 4.72
+  '2027':
+    # HT/NT nur im 2. und 3. Quartal, sonst ganztägig ST
+    Q1:
+     - from: '00:00'
+       to: '24:00'
+       tariff: ST
+       price_ct_kwh_net: 5.51
+    Q2:
+     - from: '00:00'
+       to: '10:00'
+       tariff: ST
+       price_ct_kwh_net: 5.51
+     - from: '10:00'
+       to: '15:00'
+       tariff: NT
+       price_ct_kwh_net: 0.55
+     - from: '15:00'
+       to: '18:00'
+       tariff: ST
+       price_ct_kwh_net: 5.51
+     - from: '18:00'
+       to: '21:00'
+       tariff: HT
+       price_ct_kwh_net: 8.74
+     - from: '21:00'
+       to: '24:00'
+       tariff: ST
+       price_ct_kwh_net: 5.51
+    Q3:
+     - from: '00:00'
+       to: '10:00'
+       tariff: ST
+       price_ct_kwh_net: 5.51
+     - from: '10:00'
+       to: '15:00'
+       tariff: NT
+       price_ct_kwh_net: 0.55
+     - from: '15:00'
+       to: '18:00'
+       tariff: ST
+       price_ct_kwh_net: 5.51
+     - from: '18:00'
+       to: '21:00'
+       tariff: HT
+       price_ct_kwh_net: 8.74
+     - from: '21:00'
+       to: '24:00'
+       tariff: ST
+       price_ct_kwh_net: 5.51
+    Q4:
+     - from: '00:00'
+       to: '24:00'
+       tariff: ST
+       price_ct_kwh_net: 5.51

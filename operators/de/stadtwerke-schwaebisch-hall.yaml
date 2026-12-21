@@ -2,6 +2,8 @@
 # Netzbetreiber: Stadtwerke Schwäbisch Hall GmbH
 # Quelle 2026: https://stadtwerke-hall.de/fileadmin/files/Downloads/Netzdaten_Strom/4_Netzentgelte/4NNE_STW-SHA_ab_01.01.2026.pdf
 # Stand 2026: gültig ab 01.01.2026
+# Quelle 2027: https://stadtwerke-hall.de/fileadmin/files/Downloads/Netzdaten_Strom/4_Netzentgelte/4Preisblatt_NNE_Strom_2027.pdf
+# Stand 2027: nicht als vorläufig gekennzeichnet, gültig ab 01.01.2027
 
 id: stadtwerke-schwaebisch-hall
 name: "Stadtwerke Schwäbisch Hall GmbH"
@@ -104,3 +106,72 @@ tariffs:
         to: "24:00"
         tariff: NT
         price_ct_kwh_net: 1.11
+  "2027":
+    Q1:
+      - from: "00:00"
+        to: "07:30"
+        tariff: NT
+        price_ct_kwh_net: 0.99
+      - from: "07:30"
+        to: "11:00"
+        tariff: ST
+        price_ct_kwh_net: 4.93
+      - from: "11:00"
+        to: "14:00"
+        tariff: HT
+        price_ct_kwh_net: 8.02
+      - from: "14:00"
+        to: "18:00"
+        tariff: ST
+        price_ct_kwh_net: 4.93
+      - from: "18:00"
+        to: "20:00"
+        tariff: HT
+        price_ct_kwh_net: 8.02
+      - from: "20:00"
+        to: "22:00"
+        tariff: ST
+        price_ct_kwh_net: 4.93
+      - from: "22:00"
+        to: "24:00"
+        tariff: NT
+        price_ct_kwh_net: 0.99
+    Q2:
+      - from: "00:00"
+        to: "24:00"
+        tariff: ST
+        price_ct_kwh_net: 4.93
+    Q3:
+      - from: "00:00"
+        to: "24:00"
+        tariff: ST
+        price_ct_kwh_net: 4.93
+    Q4:
+      - from: "00:00"
+        to: "07:30"
+        tariff: NT
+        price_ct_kwh_net: 0.99
+      - from: "07:30"
+        to: "11:00"
+        tariff: ST
+        price_ct_kwh_net: 4.93
+      - from: "11:00"
+        to: "14:00"
+        tariff: HT
+        price_ct_kwh_net: 8.02
+      - from: "14:00"
+        to: "18:00"
+        tariff: ST
+        price_ct_kwh_net: 4.93
+      - from: "18:00"
+        to: "20:00"
+        tariff: HT
+        price_ct_kwh_net: 8.02
+      - from: "20:00"
+        to: "22:00"
+        tariff: ST
+        price_ct_kwh_net: 4.93
+      - from: "22:00"
+        to: "24:00"
+        tariff: NT
+        price_ct_kwh_net: 0.99

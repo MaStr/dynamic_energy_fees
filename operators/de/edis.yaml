@@ -2,6 +2,8 @@ id: edis
 name: E.DIS Netz GmbH
 website: https://www.e-dis-netz.de
 # https://www.e-dis-netz.de/content/dam/revu-global/e-dis-netz/dokumente/Preisblaetter_Netzentgelte_Strom_20260101.pdf
+# Quelle 2027: https://www.e-dis-netz.de/content/dam/revu-global/e-dis-netz/dokumente/Preisblaetter_Netzentgelte_Strom_20270101.pdf
+# Stand 2027: endgültig, 08.12.2026
 regions:
 - Brandenburg
 - Mecklenburg-Vorpommern
@@ -72,6 +74,76 @@ tariffs:
       tariff: ST
       price_ct_kwh_net: 5.47
     - from: '23:30'
+      to: '24:00'
+      tariff: NT
+      price_ct_kwh_net: 0.55
+  '2027':
+    # HT/NT nur im 1. und 4. Quartal, sonst ganztägig ST
+    Q1:
+    - from: '00:00'
+      to: '04:45'
+      tariff: NT
+      price_ct_kwh_net: 0.55
+    - from: '04:45'
+      to: '09:45'
+      tariff: ST
+      price_ct_kwh_net: 5.48
+    - from: '09:45'
+      to: '11:45'
+      tariff: HT
+      price_ct_kwh_net: 8.5
+    - from: '11:45'
+      to: '16:45'
+      tariff: ST
+      price_ct_kwh_net: 5.48
+    - from: '16:45'
+      to: '20:15'
+      tariff: HT
+      price_ct_kwh_net: 8.5
+    - from: '20:15'
+      to: '23:45'
+      tariff: ST
+      price_ct_kwh_net: 5.48
+    - from: '23:45'
+      to: '24:00'
+      tariff: NT
+      price_ct_kwh_net: 0.55
+    Q2:
+    - from: '00:00'
+      to: '24:00'
+      tariff: ST
+      price_ct_kwh_net: 5.48
+    Q3:
+    - from: '00:00'
+      to: '24:00'
+      tariff: ST
+      price_ct_kwh_net: 5.48
+    Q4:
+    - from: '00:00'
+      to: '04:45'
+      tariff: NT
+      price_ct_kwh_net: 0.55
+    - from: '04:45'
+      to: '09:45'
+      tariff: ST
+      price_ct_kwh_net: 5.48
+    - from: '09:45'
+      to: '11:45'
+      tariff: HT
+      price_ct_kwh_net: 8.5
+    - from: '11:45'
+      to: '16:45'
+      tariff: ST
+      price_ct_kwh_net: 5.48
+    - from: '16:45'
+      to: '20:15'
+      tariff: HT
+      price_ct_kwh_net: 8.5
+    - from: '20:15'
+      to: '23:45'
+      tariff: ST
+      price_ct_kwh_net: 5.48
+    - from: '23:45'
       to: '24:00'
       tariff: NT
       price_ct_kwh_net: 0.55

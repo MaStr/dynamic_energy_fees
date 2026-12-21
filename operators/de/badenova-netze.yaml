@@ -2,8 +2,8 @@
 # Netzbetreiber: Badenova Netze GmbH
 # Quelle 2026: https://a.storyblok.com/f/307935/x/d69043aead/nne_strom_2026_preisblatt_final.pdf
 # Stand 2026: final, gültig ab 01.01.2026
-# Quelle 2027: https://a.storyblok.com/f/307935/x/a192bdfc3e/nne_strom_2027_preisblatt_vorlaufig.pdf
-# Stand 2027: vorläufig zum 15.10.2026
+# Quelle 2027: https://a.storyblok.com/f/307935/x/a0926454f4/nne_strom_2027_preisblatt.pdf
+# Stand 2027: endgültig, gültig ab 01.01.2027
 
 id: badenova-netze
 name: "Badenova Netze GmbH"
@@ -67,7 +67,7 @@ tariffs:
         tariff: NT
         price_ct_kwh_net: 2.51
   "2027":
-    # VORLÄUFIG (Veröffentlichung nach § 20 Abs. 1 EnWG) – endgültige Werte folgen zum Jahresende; 2027 in allen Quartalen
+    # Stand 2027: endgültig, gültig ab 01.01.2027; 2027 in allen Quartalen
     Q1:
       - from: "00:00"
         to: "07:30"

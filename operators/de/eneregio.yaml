@@ -2,6 +2,8 @@
 # Netzbetreiber: eneREGIO GmbH
 # Quelle: https://www.eneregio.com/wp-content/uploads/2025/12/Netzentgelte-Strom-eneREGIO-GmbH-Preisblatt-2026-V1.2.pdf
 # Stand Preisblatt: Version 1.2, 17.12.2025, gültig 01.01.2026–31.12.2026
+# Quelle 2027: https://www.eneregio.com/wp-content/uploads/2026/11/Netzentgelte-Strom-2027-V1.1.pdf
+# Stand 2027: nicht als vorläufig gekennzeichnet, 11.11.2026 (V1.1)
 
 id: eneregio
 name: "eneREGIO GmbH"
@@ -127,3 +129,184 @@ tariffs:
         to: "24:00"
         tariff: NT
         price_ct_kwh_net: 3.49
+  "2027":
+    Q1:
+      - from: "00:00"
+        to: "07:15"
+        tariff: NT
+        price_ct_kwh_net: 3.30
+      - from: "07:15"
+        to: "11:45"
+        tariff: ST
+        price_ct_kwh_net: 8.25
+      - from: "11:45"
+        to: "13:00"
+        tariff: HT
+        price_ct_kwh_net: 14.33
+      - from: "13:00"
+        to: "14:45"
+        tariff: ST
+        price_ct_kwh_net: 8.25
+      - from: "14:45"
+        to: "15:45"
+        tariff: HT
+        price_ct_kwh_net: 14.33
+      - from: "15:45"
+        to: "18:00"
+        tariff: ST
+        price_ct_kwh_net: 8.25
+      - from: "18:00"
+        to: "19:00"
+        tariff: HT
+        price_ct_kwh_net: 14.33
+      - from: "19:00"
+        to: "21:30"
+        tariff: ST
+        price_ct_kwh_net: 8.25
+      - from: "21:30"
+        to: "22:00"
+        tariff: NT
+        price_ct_kwh_net: 3.30
+      - from: "22:00"
+        to: "23:30"
+        tariff: ST
+        price_ct_kwh_net: 8.25
+      - from: "23:30"
+        to: "24:00"
+        tariff: NT
+        price_ct_kwh_net: 3.30
+    Q2:
+      - from: "00:00"
+        to: "07:15"
+        tariff: NT
+        price_ct_kwh_net: 3.30
+      - from: "07:15"
+        to: "11:45"
+        tariff: ST
+        price_ct_kwh_net: 8.25
+      - from: "11:45"
+        to: "13:00"
+        tariff: HT
+        price_ct_kwh_net: 14.33
+      - from: "13:00"
+        to: "14:45"
+        tariff: ST
+        price_ct_kwh_net: 8.25
+      - from: "14:45"
+        to: "15:45"
+        tariff: HT
+        price_ct_kwh_net: 14.33
+      - from: "15:45"
+        to: "18:00"
+        tariff: ST
+        price_ct_kwh_net: 8.25
+      - from: "18:00"
+        to: "19:00"
+        tariff: HT
+        price_ct_kwh_net: 14.33
+      - from: "19:00"
+        to: "21:30"
+        tariff: ST
+        price_ct_kwh_net: 8.25
+      - from: "21:30"
+        to: "22:00"
+        tariff: NT
+        price_ct_kwh_net: 3.30
+      - from: "22:00"
+        to: "23:30"
+        tariff: ST
+        price_ct_kwh_net: 8.25
+      - from: "23:30"
+        to: "24:00"
+        tariff: NT
+        price_ct_kwh_net: 3.30
+    Q3:
+      - from: "00:00"
+        to: "07:15"
+        tariff: NT
+        price_ct_kwh_net: 3.30
+      - from: "07:15"
+        to: "11:45"
+        tariff: ST
+        price_ct_kwh_net: 8.25
+      - from: "11:45"
+        to: "13:00"
+        tariff: HT
+        price_ct_kwh_net: 14.33
+      - from: "13:00"
+        to: "14:45"
+        tariff: ST
+        price_ct_kwh_net: 8.25
+      - from: "14:45"
+        to: "15:45"
+        tariff: HT
+        price_ct_kwh_net: 14.33
+      - from: "15:45"
+        to: "18:00"
+        tariff: ST
+        price_ct_kwh_net: 8.25
+      - from: "18:00"
+        to: "19:00"
+        tariff: HT
+        price_ct_kwh_net: 14.33
+      - from: "19:00"
+        to: "21:30"
+        tariff: ST
+        price_ct_kwh_net: 8.25
+      - from: "21:30"
+        to: "22:00"
+        tariff: NT
+        price_ct_kwh_net: 3.30
+      - from: "22:00"
+        to: "23:30"
+        tariff: ST
+        price_ct_kwh_net: 8.25
+      - from: "23:30"
+        to: "24:00"
+        tariff: NT
+        price_ct_kwh_net: 3.30
+    Q4:
+      - from: "00:00"
+        to: "07:15"
+        tariff: NT
+        price_ct_kwh_net: 3.30
+      - from: "07:15"
+        to: "11:45"
+        tariff: ST
+        price_ct_kwh_net: 8.25
+      - from: "11:45"
+        to: "13:00"
+        tariff: HT
+        price_ct_kwh_net: 14.33
+      - from: "13:00"
+        to: "14:45"
+        tariff: ST
+        price_ct_kwh_net: 8.25
+      - from: "14:45"
+        to: "15:45"
+        tariff: HT
+        price_ct_kwh_net: 14.33
+      - from: "15:45"
+        to: "18:00"
+        tariff: ST
+        price_ct_kwh_net: 8.25
+      - from: "18:00"
+        to: "19:00"
+        tariff: HT
+        price_ct_kwh_net: 14.33
+      - from: "19:00"
+        to: "21:30"
+        tariff: ST
+        price_ct_kwh_net: 8.25
+      - from: "21:30"
+        to: "22:00"
+        tariff: NT
+        price_ct_kwh_net: 3.30
+      - from: "22:00"
+        to: "23:30"
+        tariff: ST
+        price_ct_kwh_net: 8.25
+      - from: "23:30"
+        to: "24:00"
+        tariff: NT
+        price_ct_kwh_net: 3.30
