@@ -12,7 +12,6 @@ Nichts mehr offen.
 
 Eingetragen ist das vorläufige Preisblatt. Sobald das endgültige erscheint: Werte und Status abgleichen.
 
-- [ ] **Verify:** **Westnetz GmbH** ([`westnetz`](operators/de/westnetz.yaml)) – [Preisblatt 2027](https://www.westnetz.de/content/dam/revu-global/westnetz/documents/ueber-westnetz/unser-netz/netzentgelte-strom/preisblaetter-westnetz-strom-01-01-2027.pdf) – Website gesperrt (Cloudflare), Werte konnten nicht geprüft werden
 - [ ] **Verify:** **Energie Waldeck-Frankenberg GmbH** ([`ewf`](operators/de/ewf.yaml)) – [Preisblatt 2027](https://www.ewf.de/fileadmin/user_upload/netz/strom/20261013_EWF_STROM_01_Netznutzungsentgelte_2027_vorlaeufig.pdf)
 - [ ] **Verify:** **Netz Leipzig GmbH** ([`netz-leipzig`](operators/de/netz-leipzig.yaml)) – [Preisblatt 2027](https://files.l.de/lde-typo3/Netz/Downloads/Netznutzung/Strom/Netz_Leipzig_Preisblatt_voraussichtlicheNNE_Strom_2027.pdf)
 - [ ] **Verify:** **RheinNetz GmbH** ([`rheinnetz`](operators/de/rheinnetz.yaml)) – [Preisblatt 2027](https://web.cdn.rheinnetz.de/cms/dokumente/netzentgelte-strom/vorlaeufige-netzentgelte-strom-2027-ab-dem-01.01.2027.pdf) – Tabelle im 2027er Blatt ist mit „Zeitfenster 2026“ überschrieben, Zeiten aber neu
@@ -67,3 +66,4 @@ Die vorläufigen Werte wurden am 21.12.2026 mit dem endgültigen Preisblatt verg
 - [x] **Verify:** **Stadtwerke Berlin (Stromnetz Berlin)** ([`stadtwerke-berlin`](operators/de/stadtwerke-berlin.yaml)) – [Preisblatt 2027](https://www.stromnetz.berlin/files/globalassets/dokumente/entgelte/zugang/entgelte-01-01-2027/nne-b-2027_20261215.pdf)
 - [x] **Verify:** **SWM Infrastruktur GmbH & Co. KG** ([`swm-infrastruktur`](operators/de/swm-infrastruktur.yaml)) – [Preisblatt 2027](https://www.swm-infrastruktur.de/dam/swm-infrastruktur/dokumente/strom/netzzugang-netznutzungsentgelte/preisblaetter-2027/strom-preisblatt-2027.pdf)
 - [x] **Verify:** **Bayernwerk Netz GmbH** ([`bayernwerk`](operators/de/bayernwerk.yaml)) – [Website](https://www.bayernwerk-netz.de), `bayernwerk-preisblatt-netzentgelte-2027.pdf` – HT-Fenster 2027 18–21 Uhr statt 17–22 Uhr
+- [x] **Verify:** **Westnetz GmbH** ([`westnetz`](operators/de/westnetz.yaml)) – [Preisblatt 2027](https://www.westnetz.de/content/dam/revu-global/westnetz/documents/ueber-westnetz/unser-netz/netzentgelte-strom/preisblaetter-westnetz-strom-01-01-2027.pdf)
